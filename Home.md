@@ -37,7 +37,7 @@ Introduction
 	
 Through the use of drones equipped with multispectral cameras that monitor a certain area and GPS to determine its precise location, which can be used in the event of a natural disaster or to patrol the municipality on a daily basis, observing, capturing images and transmitting the information to a center. computing, the state of the streets, lighting, power lines, losses of natural gas and drinking water.
 
-https://drive.google.com/drive/folders/1-GWchUt3f_neKYpJimZuFlz_D9bSX-HP
+![](https://drive.google.com/drive/folders/1-GWchUt3f_neKYpJimZuFlz_D9bSX-HP)
 
 Objective
 
