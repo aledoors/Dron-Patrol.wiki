@@ -1,30 +1,20 @@
+## CHALLENGE
 
-CHALLENGE
+## DRONES AND SATELLITES FOR URBAN DEVELOPMENT
 
-DRONES AND SATELLITES FOR URBAN DEVELOPMENT
+# Drone patrols
 
-Drone patrols
-
-Team: Morón, we have a problem
+# Team: Morón, we have a problem
 
 Team members:
+
 Dlouhi Federico				DNI 30223471
+
 Nicolini Carlos Alejandro 		DNI 26583013
+
 Passarelli Maximiliano			DNI 35157088
-Silvestri Alejandro			DNI 21522455				
 
-INDEX
-
-Summary	3
-Details	3
-Introduction	3
-Objective	4
-Project Description	4
-Technical specifications	6
-Detection of faulty power line and locate civilians in disaster areas	6
-Approach to water leak detection	8
-Approach to the detection of road damage	8
-Approach for Gas Leak Detection	9
+Silvestri Alejandro			DNI 21522455
 
 Summary
 
